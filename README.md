@@ -31,6 +31,13 @@ sudo cp renderer.js  /usr/lib/github-desktop/resources/app/renderer.js
 
 AppImage 用户替换 `<挂载目录>/resources/app/` 下的同名文件即可；若为只读挂载，可先解包 squashfs 再替换。
 
+完成后界面
+---
+![](image/images/1.png)
+![](image/images/2.png)
+
+---
+
 ## 回滚
 
 用第 1 步的 `~/main.js.bak`、`~/renderer.js.bak` 覆盖回去即可，无需重装。
